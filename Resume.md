@@ -14,7 +14,7 @@ Results-driven systems engineer with a decade of experience developing secure, r
 
 ## Experience
 
-### **Embedded Systems Architect** | Sensoteq | Jan 2026 - Present
+### **Embedded Systems Architect** | Sensoteq | Jan 2026 - Sept 2026
 
 _Bristol, UK_
 

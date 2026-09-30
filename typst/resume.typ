@@ -32,9 +32,9 @@
 = Experience
 
 #resume-entry(
-  title: "Embedded Systems Architect ",
+  title: "Embedded Systems Architect (contract)",
   location: "Bristol, UK",
-  date: "Jan 2026 - Present",
+  date: "Jan 2026 - Sept 2026",
   description: "Sensoteq",
 )
 

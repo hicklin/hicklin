@@ -40,9 +40,22 @@
               ++ (with typstPackages; [
                 # Typst packages
               ]);
-            shellHook = ''
-              export TYPST_FONT_PATHS="${pkgs.source-sans}/share/fonts:${pkgs.source-sans-pro}/share/fonts:${pkgs.libertinus}/share/fonts"
-            '';
+            shellHook =
+              let
+                fonts = with pkgs; [
+                  source-sans
+                  source-sans-pro
+                  libertinus # resume.typ body font
+                  roboto # modern-cv header font
+                  font-awesome_7 # modern-cv / fontawesome icons
+                  paratype-pt-serif # modernpro-coverletter body font
+                ];
+              in
+              ''
+                export TYPST_FONT_PATHS="${
+                  pkgs.lib.concatMapStringsSep ":" (f: "${f}/share/fonts") fonts
+                }"
+              '';
           };
         }
       );

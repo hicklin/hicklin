@@ -80,7 +80,7 @@ Led the development of an industrial embedded Linux data-logger for collecting d
 - Designed and built hardware, developed testing applications, and implemented core software in C++.
 - Created a custom OS with cross-compilers and an update server, established cloud infrastructure, and developed a web interface.
 - Introduced and managed DevOps pipelines with comprehensive feature unit tests.
-- Contributed to the Breathe London project with Google and Imperial College London, responsible for logging air quality and position data from mobile monitoring units.
+- Contributed to the Breathe London project with Google and King's College London, responsible for logging air quality and position data from mobile monitoring units.
 
 **Technologies:** C++, Yocto, Embedded Systems, MySQL, Google Cloud Platform
 

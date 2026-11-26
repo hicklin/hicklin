@@ -53,7 +53,7 @@
 #resume-entry(
   title: "Rust software engineer",
   location: "Bristol, UK",
-  date: "Aug 2025 - Jan 2026",
+  date: "Aug 2025 - Present",
   description: "Open-source",
 )
 
@@ -112,7 +112,7 @@
   - Designed and built hardware, developed testing applications, and implemented core software in C++.
   - Created a custom OS with cross-compilers and an update server, established cloud infrastructure, and developed a web interface.
   - Introduced and managed DevOps pipelines with comprehensive feature unit tests.
-  - Contributed to the Breathe London project with Google and Imperial College London, responsible for logging air quality and position data from mobile monitoring units.
+  - Contributed to the Breathe London project with Google and King's College London, responsible for logging air quality and position data from mobile monitoring units.
 ]
 
 #resume-entry(

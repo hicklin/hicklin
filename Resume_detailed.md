@@ -111,7 +111,7 @@ I enhanced the development process by introducing unit testing and structured ag
 ##### Cloud Architecture & Web Interface Development
 I designed and implemented the necessary cloud infrastructure for data aggregation, storage, and analysis. This included setting up secure data transmission protocols, designing database schemas optimised for time-series environmental data, and developing initial web interfaces for data visualisation and system management.
 ##### High-Profile Collaborative Research Project
-As part of the Breathe London project, I collaborated with engineers from Google and researchers from Imperial College London on mobile air quality monitoring. I was responsible for developing systems that reliably collected and managed air quality and position data from vehicle-mounted instruments, enabling the creation of detailed pollution maps across London. This work required innovative solutions for data synchronisation, GPS integration, and real-time data validation in challenging mobile environments.
+As part of the Breathe London project, I collaborated with engineers from Google and researchers from King's College London on mobile air quality monitoring. I was responsible for developing systems that reliably collected and managed air quality and position data from vehicle-mounted instruments, enabling the creation of detailed pollution maps across London. This work required innovative solutions for data synchronisation, GPS integration, and real-time data validation in challenging mobile environments.
 
 #### Technologies & Methodologies:
 

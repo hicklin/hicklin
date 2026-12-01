@@ -6,6 +6,7 @@
     lastname: "Hicklin",
     email: "resume@hicklin.mt",
     github: "hicklin",
+    homepage: "https://hicklin.mt",
     birth: "1989",
     linkedin: "william-hicklin",
     positions: (

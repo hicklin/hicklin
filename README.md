@@ -2,6 +2,8 @@
 
 I'm a principled engineer with a scientific mindset. I approach problems with objectivity and strive to minimise bias in my thinking and work.
 
+📖 Read more about my principles and past projects at **[hicklin.mt](https://hicklin.mt/)**.
+
 ## My Mission
 
 I've become convinced that C/C++ needs to be phased out from embedded systems for security and maintainability reasons.
